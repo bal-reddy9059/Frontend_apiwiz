@@ -1,0 +1,15 @@
+{
+  "user": {
+    "name": "Rahul",
+    "age": 25,
+    "address": {
+      "city": "Hyderabad",
+      "zip": "500001"
+    }
+  },
+  "items": [
+    { "id": 1, "name": "Pen", "price": 10.5 },
+    { "id": 2, "name": "Book", "price": 50 }
+  ],
+  "meta": null
+}
